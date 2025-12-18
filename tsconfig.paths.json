@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@@/*": [
+        ".dumi/tmp/*"
+      ],
+      "@marshal/plugin-proto/client": [
+        "packages/plugins/@marshal/plugin-proto/src/client"
+      ],
+      "@marshal/plugin-proto/package.json": [
+        "packages/plugins/@marshal/plugin-proto/package.json"
+      ],
+      "@marshal/plugin-proto": [
+        "packages/plugins/@marshal/plugin-proto/src"
+      ]
+    }
+  }
+}
